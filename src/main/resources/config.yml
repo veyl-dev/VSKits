@@ -1,0 +1,68 @@
+settings:
+  global-kits: true
+  clear-inventory: true
+  load-armor: true
+  load-offhand: true
+  sounds: true
+  particles: true
+  cooldown:
+    enabled: true
+    seconds: 60
+    admin-bypass: true
+  require-per-kit-permission: false
+  announce-load: false
+  announce-save: false
+  allow-overwrite: true
+  drop-overflow: true
+  close-gui-after-click: false
+  heal-on-load: false
+  feed-on-load: false
+  clear-effects-on-load: false
+  effects-to-clear: [SPEED, SLOWNESS, HASTE, MINING_FATIGUE, STRENGTH, INSTANT_HEALTH, INSTANT_DAMAGE, JUMP_BOOST, NAUSEA, REGENERATION, RESISTANCE, FIRE_RESISTANCE, WATER_BREATHING, INVISIBILITY, BLINDNESS, NIGHT_VISION, WEAKNESS, POISON, WITHER, ABSORPTION, SATURATION, GLOWING, LEVITATION, LUCK, UNLUCK]
+messages:
+  prefix: '&#71C9FF&lVSKITS &8» &r'
+  no-permission: '&cYou do not have permission.'
+  player-only: '&cThis command can only be used by a player.'
+  usage: '&7Usage: &f/kit [load|save|delete|list|settings|reload] [name]'
+  saved: '&aSaved kit &f{kit}&a.'
+  loaded: '&aLoaded kit &f{kit}&a.'
+  deleted: '&aDeleted kit &f{kit}&a.'
+  missing-kit: '&cThat kit does not exist.'
+  exists: '&cThat kit already exists and overwriting is disabled.'
+  global-disabled: '&cGlobal kits are disabled.'
+  kit-permission: '&cNo permission. Required: &f{permission}'
+  cooldown: '&cWait &f{time}&c before using this kit again.'
+  no-kits: '&7No kits have been saved yet.'
+  kit-list: '&#71C9FF&lAvailable Kits'
+  settings-reloaded: '&aConfiguration reloaded.'
+  load-announcement: '&f{player} &7loaded kit &#71C9FF{kit}&7.'
+  save-announcement: '&f{player} &7saved kit &#71C9FF{kit}&7.'
+gui:
+  title: '&#17283B&lVSKITS SETTINGS'
+  close-name: '&#FF5555&lClose'
+  cooldown-name: '&#FFD900&lCooldown Time'
+  cooldown-lore: ['&7Current: &f{seconds} seconds', '&f', '&eLeft Click: &a+10 seconds', '&eRight Click: &c-10 seconds', '&eDrop Key: &cReset to 0']
+  enabled: '&#71F521&l{setting}'
+  disabled: '&#FF5555&l{setting}'
+  toggle-lore: ['&7Current: {state}', '&f', '&7{description}', '&f', '&#FFD900Click to toggle.']
+  descriptions:
+    global-kits: 'Allows regular players to use kits.'
+    clear-inventory: 'Clears inventory before loading a kit.'
+    load-armor: 'Loads saved armor.'
+    load-offhand: 'Loads the saved offhand item.'
+    sounds: 'Plays feedback sounds.'
+    particles: 'Shows feedback particles.'
+    cooldown-enabled: 'Enables per-kit cooldowns.'
+    admin-bypass-cooldown: 'Admins can ignore cooldowns.'
+    require-per-kit-permission: 'Requires kits.kit.<kitname>.'
+    announce-load: 'Broadcasts when a kit is loaded.'
+    announce-save: 'Broadcasts when a kit is saved.'
+    allow-overwrite: 'Allows saving over existing kits.'
+    drop-overflow: 'Drops items when inventory is full.'
+    close-gui-after-click: 'Closes settings after changing a value.'
+    heal-on-load: 'Heals players when loading a kit.'
+    feed-on-load: 'Fills hunger when loading a kit.'
+    clear-effects-on-load: 'Removes configured potion effects.'
+storage:
+  kits-file: kits.yml
+  cooldowns-file: cooldowns.yml
