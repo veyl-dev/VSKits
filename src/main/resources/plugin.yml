@@ -1,0 +1,21 @@
+name: VSKits
+version: 1.0.0
+main: studio.veyl.vskits.VSKitsPlugin
+api-version: '1.21'
+authors: [Veyl Studio]
+description: Configurable player kits for Paper servers.
+commands:
+  kit:
+    description: Save, load, list, and manage kits.
+    usage: /kit
+    permission: vskits.use
+permissions:
+  vskits.use:
+    description: Allows players to use kit commands.
+    default: true
+  vskits.admin:
+    description: Allows kit administration and settings access.
+    default: op
+  vskits.kit.*:
+    description: Allows access to all individually permissioned kits.
+    default: op
